@@ -1,0 +1,7 @@
+.env
+data/*.csv
+data/review_comments_txt/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
