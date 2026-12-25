@@ -1,6 +1,6 @@
 # Retail Media Analytics on the Olist Marketplace: Big Data Capstone Portfolio
 
-**Module:** Big Data & Cloud-based AI Systems, MSc Artificial Intelligence & Data Science
+**Module:** Big Data & Cloud-based AI Systems, Masters in Artificial Intelligence & Applied Data Science
 
 ## Purpose
 
